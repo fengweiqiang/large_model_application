@@ -1,10 +1,12 @@
+
+
 # 大模型应用练习
 
 ## 准备环境
 
 ### 1. 安装ollama`https://ollama.com/`
 ### 2. 启动ollama `ollama serve`
-### 3. 拉取模型 `https://ollama.com/library` `ollama pull [model]`
+### 3. 拉取模型 `https://ollama.com/library` `ollama pull llava:7b` `ollama pull nomic-embed-text:latest`
 ### 4.下载milvus向量数据库 `wget https://github.com/milvus-io/milvus/releases/download/v2.3.3/milvus-standalone-docker-compose.yml -O docker-compose.yml`
 ### 5.启动milvus `docker compose up -d`
 ### 6.拉取代码 `git clone https://github.com/fengweiqiang/large_model_application.git`
